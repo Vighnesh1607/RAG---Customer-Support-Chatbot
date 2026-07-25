@@ -1,4 +1,4 @@
-# TechNova Customer Support RAG Chatbot
+# Customer Support RAG Chatbot
 
 A fully local Retrieval-Augmented Generation (RAG) customer support chatbot.
 **No API keys, no paid services, no internet calls at inference time** — everything
