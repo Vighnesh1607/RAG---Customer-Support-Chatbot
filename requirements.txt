@@ -1,0 +1,29 @@
+# Core LangChain
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-huggingface==0.1.2
+langchain-ollama==0.2.2
+langchain-text-splitters==0.3.4
+
+# Vector store
+chromadb==0.5.23
+
+# Embeddings (local, no API key)
+sentence-transformers==3.3.1
+
+# Document loading
+unstructured==0.16.11
+markdown==3.7
+pypdf==5.1.0
+
+# UI
+streamlit==1.41.1
+
+# Evaluation
+ragas==0.2.10
+datasets==3.2.0
+nest-asyncio==1.6.0
+
+# Utilities
+python-dotenv==1.0.1
+pandas==2.2.3
